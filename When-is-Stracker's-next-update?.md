@@ -1,1 +1,0 @@
-Stracker is a human being, just like anybody else. If the loader needs to be updated, you can be sure he'll be working on it. In the meantime, leave him be.
