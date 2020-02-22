@@ -1,1 +1,1 @@
-Welcome to the MHW Modding FAQ. Below you will find a series of our frequently asked questions. Click on your question to be provided with an answer.
+**Welcome to the MHW Modding FAQ. Below you will find a series of our frequently asked questions. Click on your question to be provided with an answer.**
