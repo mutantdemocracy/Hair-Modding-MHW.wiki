@@ -1,1 +1,0 @@
-You can use JodoZT's [MHW NoChunk](https://www.nexusmods.com/monsterhunterworld/mods/411) to selectively unchunk your files. This prevents you from having to unchunk entire gigabytes of files.
