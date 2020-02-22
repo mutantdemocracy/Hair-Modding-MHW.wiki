@@ -1,1 +1,0 @@
-[Ezekiel's MHW Modding Wiki](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
