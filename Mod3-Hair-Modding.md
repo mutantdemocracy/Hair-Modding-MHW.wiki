@@ -13,25 +13,23 @@ In the instance you have a more complex model/bones or you want to be extra sure
 In this instance, the mod3 has been changed to properly use a player hair armature, so the braids behave much better and clip a lot less.
 ![](https://user-images.githubusercontent.com/61340241/79902012-992ed280-83c5-11ea-8da6-9b55d5a56f2b.jpg)
 
-![](https://user-images.githubusercontent.com/61340241/79902012-992ed280-83c5-11ea-8da6-9b55d5a56f2b.jpg)
-
 Here we have a player hair, specifically hair105. You'll want to notice the bone located near the middle of the head.
-![](https://user-images.githubusercontent.com/61340241/79902056-ac41a280-83c5-11ea-9031-15064db6b00c.png)
-
-You'll then highlight all of the bones and the mesh, deleting them. Be careful not to delete the armature that sits in the middle, though. This gives you a clean slate to import your hair mesh and new bones.
 ![](https://user-images.githubusercontent.com/61340241/79902070-afd52980-83c5-11ea-99d8-538e690ba298.png)
 
-You'll now make sure to open the mesh and bones you want to use into a separate version of Blender.
+You'll then highlight all of the bones and the mesh, deleting them. Be careful not to delete the armature that sits in the middle, though. This gives you a clean slate to import your hair mesh and new bones.
 ![](https://user-images.githubusercontent.com/61340241/79902076-b499dd80-83c5-11ea-994d-fb841c4c14d4.png)
 
-From there you need to select the mesh and all of the bones(Shift + Right Click) that you want to use. You'll specifically want the bone located at the face, in this case named Bone.002, as your focus and select everything connected above it. Note that although the bones located at the bottom of the braids are below the bone located in the face, it has lines only connecting to the bones located above your focus bone. This means everything is parented in connection to that bone. 
+You'll now make sure to open the mesh and bones you want to use into a separate version of Blender.
 ![](https://user-images.githubusercontent.com/61340241/79902082-b8c5fb00-83c5-11ea-92bd-aed90ebd8ccf.png)
+
+From there you need to select the mesh and all of the bones(Shift + Right Click) that you want to use. You'll specifically want the bone located at the face, in this case named Bone.002, as your focus and select everything connected above it. Note that although the bones located at the bottom of the braids are below the bone located in the face, it has lines only connecting to the bones located above your focus bone. This means everything is parented in connection to that bone. 
+![](https://user-images.githubusercontent.com/61340241/79902089-bc598200-83c5-11ea-9029-aff7c38617b6.png)
 
 You'll now copy your selected mesh and bones(Ctrl + C), go back to your mostly empty mod3, and paste(Ctrl + V) your mesh and bones.
 ![](https://user-images.githubusercontent.com/61340241/79902103-c11e3600-83c5-11ea-9dc7-920baa5ff44a.png)
 
 You now have your bones already set up where they need to be, while your mesh will be higher up. You'll need to select and move the mesh back down to fit where it's supposed to against the bones. You will want to use the helmet model that you copied from as a reference for where the mesh needs to be located in relation to the bones. Do not move the bones. Use the blue(y-axis) and green(x-axis) arrows to move your mesh.
-![](https://user-images.githubusercontent.com/61340241/79902089-bc598200-83c5-11ea-9029-aff7c38617b6.png)
+![](https://user-images.githubusercontent.com/61340241/79902117-c54a5380-83c5-11ea-90f9-871747b976a9.png)
 
 After it is lined up properly, you will want to select the bone located where the face is and then select the armature. You'll then parent the bone to the armature while keeping transform.
 
