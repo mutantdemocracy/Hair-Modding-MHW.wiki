@@ -33,4 +33,6 @@ You'll now copy your selected mesh and bones(Ctrl + C), go back to your mostly e
 You now have your bones already set up where they need to be, while your mesh will be higher up. You'll need to select and move the mesh back down to fit where it's supposed to against the bones. You will want to use the helmet model that you copied from as a reference for where the mesh needs to be located in relation to the bones. Do not move the bones. Use the blue(y-axis) and green(x-axis) arrows to move your mesh.
 ![](https://imgur.com/ZLDeDuv)
 
-Once it is lined up properly, you can export after fixing any warnings or errors.
+After it is lined up properly, you will want to select the bone located where the face is and then select the armature. You'll then parent the bone to the armature while keeping transform.
+
+You can now export after clearing up and warnings or errors.
