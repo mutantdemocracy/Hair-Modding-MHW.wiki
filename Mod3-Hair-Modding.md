@@ -29,7 +29,7 @@ From there you need to select the mesh and all of the bones(Shift + Right Click)
 
 You'll now copy your selected mesh and bones(Ctrl + C), go back to your mostly empty mod3, and paste(Ctrl + V) your mesh and bones.
 ![](https://user-images.githubusercontent.com/61340241/79902103-c11e3600-83c5-11ea-9dc7-920baa5ff44a.png)
-https://user-images.githubusercontent.com/61340241/79902103-c11e3600-83c5-11ea-9dc7-920baa5ff44a.png
+
 You now have your bones already set up where they need to be, while your mesh will be higher up. You'll need to select and move the mesh back down to fit where it's supposed to against the bones. You will want to use the helmet model that you copied from as a reference for where the mesh needs to be located in relation to the bones. Do not move the bones. Use the blue(y-axis) and green(x-axis) arrows to move your mesh.
 ![](https://user-images.githubusercontent.com/61340241/79902089-bc598200-83c5-11ea-9029-aff7c38617b6.png)
 
