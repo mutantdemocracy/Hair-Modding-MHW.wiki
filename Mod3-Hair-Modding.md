@@ -28,10 +28,10 @@ From there you need to select the mesh and all of the bones(Shift + Right Click)
 ![](https://user-images.githubusercontent.com/61340241/79902082-b8c5fb00-83c5-11ea-92bd-aed90ebd8ccf.png)
 
 You'll now copy your selected mesh and bones(Ctrl + C), go back to your mostly empty mod3, and paste(Ctrl + V) your mesh and bones.
-![](https://user-images.githubusercontent.com/61340241/79902089-bc598200-83c5-11ea-9029-aff7c38617b6.png)
-
-You now have your bones already set up where they need to be, while your mesh will be higher up. You'll need to select and move the mesh back down to fit where it's supposed to against the bones. You will want to use the helmet model that you copied from as a reference for where the mesh needs to be located in relation to the bones. Do not move the bones. Use the blue(y-axis) and green(x-axis) arrows to move your mesh.
 ![](https://user-images.githubusercontent.com/61340241/79902103-c11e3600-83c5-11ea-9dc7-920baa5ff44a.png)
+https://user-images.githubusercontent.com/61340241/79902103-c11e3600-83c5-11ea-9dc7-920baa5ff44a.png
+You now have your bones already set up where they need to be, while your mesh will be higher up. You'll need to select and move the mesh back down to fit where it's supposed to against the bones. You will want to use the helmet model that you copied from as a reference for where the mesh needs to be located in relation to the bones. Do not move the bones. Use the blue(y-axis) and green(x-axis) arrows to move your mesh.
+![](https://user-images.githubusercontent.com/61340241/79902089-bc598200-83c5-11ea-9029-aff7c38617b6.png)
 
 After it is lined up properly, you will want to select the bone located where the face is and then select the armature. You'll then parent the bone to the armature while keeping transform.
 
