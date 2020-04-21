@@ -1,11 +1,13 @@
 This page will teach you about setting up the model and bones for your hair.
 
 **Basic renaming**
+
 There are some instances in which a hair mod3 can be directly used from a helmet. All that needs to be done is a rename to the proper hair. It seems that this mostly happens when the bones and mesh are very simple. For instance, the hair below is using the exact same bones and armature as the Banbaro Beta hair.
 ![](https://imgur.com/a/FXWtel5)
 This works because the hair is very simple and does not clip. The more complicated the bones become, the more likely it is that you'll need to edit the mod3.
 
 **Mod3 editing**
+
 In the instance you have a more complex model/bones or you want to be extra sure that everything looks proper, you can use model edits. For example, we have Banbaro Alpha hair here as a player hair. It's using an unchanged mod3 that has been renamed. Notice how the braids in the front clip through the arms?
 ![](https://staticdelivery.nexusmods.com/mods/2531/images/3199/3199-1587452012-420215229.jpeg)
 In this instance, the mod3 has been changed to properly use a player hair armature, so the braids behave much better and clip a lot less.
