@@ -14,16 +14,23 @@ In this instance, the mod3 has been changed to properly use a player hair armatu
 ![](https://cdn.discordapp.com/attachments/606154391405199380/702053141893611560/20200421000730_1.jpg)
 
 ![](https://imgur.com/Kmx6s84)
+
 Here we have a player hair, specifically hair105. You'll want to notice the bone located near the middle of the head.
 ![](https://imgur.com/uq7PMGL)
+
 You'll then highlight all of the bones and the mesh, deleting them. Be careful not to delete the armature that sits in the middle, though. This gives you a clean slate to import your hair mesh and new bones.
 ![](https://imgur.com/nhjfYSh)
+
 You'll now make sure to open the mesh and bones you want to use into a separate version of Blender.
 ![](https://imgur.com/iEwZQCm)
+
 From there you need to select the mesh and all of the bones(Shift + Right Click) that you want to use. You'll specifically want the bone located at the face, in this case named Bone.002, as your focus and select everything connected above it. Note that although the bones located at the bottom of the braids are below the bone located in the face, it has lines only connecting to the bones located above your focus bone. This means everything is parented in connection to that bone. 
 ![](https://imgur.com/lI1NYkZ)
+
 You'll now copy your selected mesh and bones(Ctrl + C), go back to your mostly empty mod3, and paste(Ctrl + V) your mesh and bones.
 ![](https://imgur.com/cgmzXSQ)
+
 You now have your bones already set up where they need to be, while your mesh will be higher up. You'll need to select and move the mesh back down to fit where it's supposed to against the bones. You will want to use the helmet model that you copied from as a reference for where the mesh needs to be located in relation to the bones. Do not move the bones. Use the blue(y-axis) and green(x-axis) arrows to move your mesh.
 ![](https://imgur.com/ZLDeDuv)
+
 Once it is lined up properly, you can export after fixing any warnings or errors.
