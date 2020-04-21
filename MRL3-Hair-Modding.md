@@ -15,10 +15,13 @@ When using a material for your hair in an armor, you'll want to use one that wil
 
 Here we see a value of zero in the red box. This tells the game that your material will not be using CMM and can instead be colored when used as a player hair. 
 ![](https://imgur.com/ODZVGeu)
+
 This coloring does not work when used in an armor slot. **Standard** materials don't generally have this value set to zero, but it can be set to this to allow it to be colored when used as a player hair.
 ![](https://imgur.com/lh1Nhfr)
+
 Setting it to zero on an armor can also help by negating the use of a CMM on a material that you do not want to be using one. This means you won't have to black out a CMM, but can instead just change the value to zero.
 
 Here we see a value of four inside the red box. This tells the game that you will be using a CMM, if one is properly able to be used by that material and the file path has been set up correctly.
 ![](https://imgur.com/3DMVbp7)
+
 You can set this to four in the instance that you have a part or parts of your hair's model that you don't want being effected by coloring.
