@@ -33,4 +33,4 @@ You now have your bones already set up where they need to be, while your mesh wi
 
 After it is lined up properly, you will want to select the bone located where the face is and then select the armature. You'll then parent the bone to the armature while keeping transform.
 
-You can now export after clearing up and warnings or errors.
+You can now export after clearing up warnings or errors.
